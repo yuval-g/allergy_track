@@ -1,0 +1,139 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "Open Sans", sans-serif;
+    direction: rtl;
+    text-align: right;
+}
+p, span, select, a, input{
+    font-family: inherit;
+}
+a{
+    color: #000;
+    text-decoration: none;
+}
+.wrapper{
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 16px;
+}
+
+h1{
+    color: #FEB5AF;
+    text-align: center;
+}
+
+.logo{
+    font-size: 48px;
+    text-shadow: 2px 2px 2px rgba(0, 0, 0, 0.8);
+}
+
+/* #FEB5AF */
+
+.text-center{
+    text-align: center;
+}
+.full-width{
+    width: 100%;
+}
+.button{
+    background-color: #FEB5AF;
+    border: none;
+    color: #222;
+    padding: 10px 20px;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 20px;
+    transition: background-color 0.35s;
+}
+.button:hover{
+    background-color: #f5988f;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="number"],
+input[type="date"],
+input[type="email"],
+select{
+    padding: 5px;
+}
+
+.title{
+    text-decoration: none;
+}
+
+.error{
+    color: #FF5C5C;
+}
+
+.success{
+    color: #3db91b;
+}
+label{
+    color: #FF5C5C;
+    display: block;
+}
+
+.home-button{
+    padding: 20px;
+    border: 2px solid black;
+    border-radius: 10px;
+    text-align: center;
+    width: 150px;
+    height: 150px;
+    margin: 20px auto;
+    display: block;
+    font-weight: bold;
+    transition: all 0.35s;
+}
+.home-button:hover{
+    box-shadow: 0px 0px 14px rgba(0, 0, 0, 0.7);
+}
+.home-button .link{
+    margin-bottom: 20px;
+}
+.home-button .fa-solid{
+    font-size: 56px;
+    color: #FF5C5C;
+}
+
+
+.fa-solid.profile,
+.fa-solid.logout,
+.fa-solid.home{
+    font-size: 32px;
+}
+.fa-solid.logout,
+.fa-solid.home{
+    color: #FF5C5C;
+}
+
+.data-table{
+    border: 1px solid gray;
+    text-align: center;
+}
+
+.data-table tr th{
+    font-weight: bold;
+    padding: 4px;
+    font-size: 20px;
+}
+.data-table tr td{
+    padding: 4px;
+}
+
+.data-table tr:nth-child(even){
+    background-color: #e7bebb;
+}
+.data-table tr:nth-child(odd){
+    background-color: #eee;
+}
+
+
+
+
